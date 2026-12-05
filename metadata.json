@@ -1,0 +1,6 @@
+{
+  "name": "E-pikipiki",
+  "description": "Smart Jiabaida (JBD) BMS monitor and live electric scooter riding cockpit with GPS speedometer, route map, and Open-Meteo weather forecast.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
