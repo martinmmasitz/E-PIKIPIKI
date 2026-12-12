@@ -24,7 +24,7 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
         with:
-          accept-android-sdk-license: True
+          accept-android-sdk-licenses: True
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
